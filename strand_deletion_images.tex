@@ -1,0 +1,161 @@
+\pdftrailerid{}
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Symplectic Images of Strand-Deletion Subgroups of Braid Groups},
+ pdfauthor={Tavis Rudd},pdflang={en}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\DeclareMathOperator{\Sp}{Sp}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\PB}{PB}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\title{Symplectic Images of Strand-Deletion\\Subgroups of Braid Groups}
+\author{Tavis Rudd}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Which integral Burau matrices at \(-1\) have a pure braid representative that becomes trivial upon deletion of any one of a prescribed set of strands? For at least five strands we determine the images, indices and least contained principal congruence levels. The first and last letters of meridian words control which classes lift. After dividing the matrix increment by its initial power of two, membership uses at most three bits per entry in suitable coordinates. We compute intersection indices using only requests of maximum size or one smaller. For sets of at least five strands a graph describes all feasible choices. With the size as input, existence is NP-complete and counting is \(\#\mathrm P\)-complete, even for pure braid words with commuting images. On four strands two or more deletion conditions give infinite index. We describe the images by their free group projections and integral lifts.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+For \(n\ge2\) let \(d_i:\PB_n\to\PB_{n-1}\) forget the \(i\)th strand of a pure
+braid. For \(1\le k\le n\) put
+\[
+ K_{n,k}=\bigcap_{i=1}^k\ker d_i .
+\]
+The first group in this descending sequence consists of the braids
+obtained by moving one point around the others. The last is the
+Brunnian subgroup. Each deletion is a separate test on the original
+braid. Conjugation by a braid permuting the strands gives the same
+problem for any prescribed set of \(k\) strands.
+
+Let \(\rho\) be the integral Burau representation at \(-1\) and
+write \(N_{n,k}=\rho(K_{n,k})\). A matrix can have a different
+braid representative passing each test. When does a single
+representative pass them all?
+
+For odd \(n\) we take the symplectic group of the integral lattice of
+rank \(n-1\). For even \(n\) we take the stabilizer of a primitive
+vector in the symplectic lattice of rank \(n\), retaining the action
+on the full lattice. In either group write \(\Gamma_n[b]\) for the
+subgroup congruent to the identity modulo \(b\). The pure braid image
+is \(\Gamma_n[2]\), by \cite[Theorem~3.3]{BM} for \(n\ge5\).
+See Section~\ref{sec:fan} for the lattice convention and
+Section~\ref{sec:rank-one} for \(n\le4\).
+
+On five strands both \(N_{5,4}\) and \(N_{5,5}\) contain
+\(\Gamma_5[64]\), and neither contains a principal subgroup of
+smaller positive level. Yet among matrices passing the first four
+tests simultaneously, exactly one coset out of \(32\) passes the
+fifth. Five independent binary characters measure the discrepancy.
+
+\begin{theorem}\label{thm:deletion-image}
+Suppose \(n\ge5\) and \(2\le k\le n\). Put \(s=k-1,\ r=n-1,\ q=r-s\)
+and \(D=\binom{r+1}2\). Here \(s\) counts the required meridians
+and \(q\) the remaining ones. Write \([P]\) for the indicator of a condition
+\(P\). Then
+\[
+ \Gamma_n[2^{s+2+[k<n]}]\ \subseteq\ N_{n,k}\
+     \subseteq\ \Gamma_n[2^s].
+\]
+The left level divides every positive level whose principal subgroup
+lies in the image. The right exponent is the largest possible.
+The index satisfies
+\[
+ \log_2[\Gamma_n[2]:N_{n,k}]=
+ \begin{cases}
+  2D-2 &s=1,\\
+  sD-\binom{s}{2}+[s\ge3]+r+\binom{q}{2}+[s=3]+q &s\ge2 .
+ \end{cases}
+\]
+\end{theorem}
+
+Brendle and Margalit proved the one-strand result
+\cite[Theorem~5.1]{BM}. Their correction \cite{BMcorr} asks about
+the passage from individual images to the image of the intersection.
+Lupini \cite[Theorem~1.1]{Lupini} proved for \(n\ge5,\ k\ge2\)
+that \(\rho(\sigma_2^4)\) is missing, that
+\(N_{n,k}\cap\Gamma_n[4]\) has finite index in \(\Gamma_n[4]\),
+and, for \(k\ge3\), that the right exponent above is sharp.
+We recover these conclusions in
+Section~\ref{sec:index}. The opposite inclusion requires control
+of the next few binary digits. Theorem~\ref{thm:entry-test} gives
+the image itself by congruences on individual entries and one sum.
+
+To see where the extra digits come from, move the first point around
+the remaining punctures. Filling a puncture kills its meridian.
+As in Lupini's expansion \cite[\S3]{Lupini}, every nonconstant term
+of a word passing the tests must contain every required letter.
+The two ends of a term determine the matrix entry it can affect.
+To reach the diagonal of an unrequired letter the term needs that
+letter twice in addition to all the required ones. Reversal cancels
+the first possible contribution. A different restriction, on the
+parity of a sum over pairs, persists for one extra step when exactly
+three letters are required.
+
+\begin{corollary}\label{cor:one-more-deletion}
+For \(4\le k<n\) the quotient \(N_{n,k}/N_{n,k+1}\) is elementary
+abelian of rank \(\binom{n-1}{2}-[k=4]\).
+\end{corollary}
+
+We prove this after the entry test. The exceptional subtraction
+records the extra parity constraint. For \(n\ge5\) the quotient at \(k=1\) is nonabelian.
+For \(k=2,3\) it is abelian of exponent eight
+(Corollary~\ref{cor:early-quotients}).
+
+Four strands behave differently. The projective action on a
+rank-two quotient gives a free group \(F\) of rank two. For two
+deletions the image there is the normal closure of one basis
+element. For three and four it is, respectively, the second and third
+term of the lower central series of \(F\). All three have infinite
+index, answering the four-strand question of
+\cite[p.~3]{Lupini}. Section~\ref{sec:rank-one} determines the
+additional congruences on integral lifts. In the Brunnian case the
+permitted translations depend on the free group element being lifted.
+The four-strand argument in Section~\ref{sec:rank-one} can be read
+independently of the graph calculations.
+
+\paragraph{Varying the requests.}
+Two further questions reverse the roles of the matrix and the
+strand labels. First, suppose several sets of strands are prescribed.
+Each set requires one common representative, but different sets
+may use different representatives of the same matrix. How many
+conditions survive in the intersection of these images?
+Theorem~\ref{thm:families} computes its index from two graphs.
+If the largest set has size \(k\), requests of size below \(k-1\)
+do not change the answer.
+
+Second, fix the matrix and ask which sets of \(k\) strands work.
+For \(k\ge5\), Theorem~\ref{thm:labels} gives a list of compulsory
+strands and a graph on the rest. The chosen set must contain the
+list and meet every edge. This makes it easy to check a proposed
+set. Yet finding whether one exists is NP-complete when \(k\)
+is part of the input, and counting the sets is \(\#\mathrm P\)-complete
+(Theorem~\ref{thm:selection}). Even a pure braid word can encode
+the hard instances. The question is about its matrix, so another
+braid with the same image may pass tests that the input braid fails.
+
+\input{integral}
+\input{layers}
+\input{recognition}
+\input{steps}
+\input{labels}
+\input{families}
+\input{selection}
+\input{rank-one}
+\input{disclosure}
+\input{references}
+\end{document}
