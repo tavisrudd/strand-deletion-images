@@ -1,5 +1,5 @@
 {
-  "content_sha256": "0a2188b0895ee8493fc734f933f3befdce775c8dafa711b8c7e4e50b013818b7",
+  "content_sha256": "cfda6a5ee88d40bc04f8e6f3f27e8b19eb6e22ccac9f262832b414294c009745",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "1d4b8911625e154e7ec9cba540560a4ce4bd65669f184c1ccc412981003c36e0",
+      "sha256": "b498ed062674b662ecdaa4014350ef6ef09b90bc5b58e6c78d84a18f652b96b2",
       "source_blob": null
     },
     {
@@ -191,67 +191,67 @@
       "source_blob": "37d21edb6cfccb2ddf49ce3493a518fce48ff102"
     },
     {
-      "bytes": 692846,
+      "bytes": 692743,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "d7a17fb2b8b5ce34fa7c875ebcaa9dc174549a8aa84fed318587a078517e07b9",
-      "source_blob": "38b771b48156a78c904275234a2cdfd5e72deaa6"
+      "sha256": "2f8eae12e949e20cb4385971027167ec8f1286d3c3e67866138f1f747bcf249f",
+      "source_blob": "a79c750c9da3ae9d7a635ee6cfab18a24c24d996"
     },
     {
-      "bytes": 14691,
+      "bytes": 14827,
       "mode": "100644",
       "path": "visual_proof/guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "dcd13eaaf4ebb318827cdd6af27eb4e81b41039eaa85e6094fc436b5a5ea612e",
-      "source_blob": "44e3e72ead04ea1bda6595336367d1a687684690"
+      "sha256": "649b907bd3b18224f4ffeeba90f9a18e42790ef86b776e153105d0c1ed46da23",
+      "source_blob": "d8d9b5e0a1df667ad79707eb825db11ec87d4542"
     },
     {
-      "bytes": 134327,
+      "bytes": 136300,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "b4169f78591365c3166a102349ca359d2c83346043c69bcae400b221189dc1be",
-      "source_blob": "d0dc2baf288dbf424e5621efadd6a979c81e701d"
+      "sha256": "b6fc82aba993aa4b25b9c624b0f78ef73572f454e6313cecad459ddd989112b4",
+      "source_blob": "49bc732c793a838d46c76528e62fca102104bc85"
     },
     {
-      "bytes": 320424,
+      "bytes": 322430,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "647d95b09d87dae15e65ae8855eadb07b1bad313a594ec308dbc5742637c5462",
-      "source_blob": "4b141382997aa86c22e985a7f72f8db6d1d23728"
+      "sha256": "b59f064bd557354486168e889300b65fdfda4f262bc632ad28ef42990c179890",
+      "source_blob": "9b71ea87fcd2e10e95490af0565558934d17d63d"
     },
     {
-      "bytes": 312007,
+      "bytes": 312086,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "7852272ab644bb046b938b92454f77ed2d6675ce3d574ce37ac0a616a26339e0",
-      "source_blob": "83efe73f5b0f09eb66f4b17e24f8e883ca2d8ec0"
+      "sha256": "18e2ee52d618803dfa819ff1a303983796b20fdea1507675c0f7c3e2c528cc15",
+      "source_blob": "d56374b395a0e30c4a5b5b146257939bb59ae86a"
     },
     {
-      "bytes": 346912,
+      "bytes": 354405,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "55f28c6ce7e48f84d47e17d817a1872f331c58b999d1187619df2d85def37dbc",
-      "source_blob": "f4e54cd4f84a760e95417508d1b56e6c8e89334b"
+      "sha256": "05733413ecc914620bcdc36b4b122a2c35ec992a789939be8c847d50c80ec5ea",
+      "source_blob": "9467b1d2b49ffc2e4fbe5d8a117351324865182d"
     },
     {
-      "bytes": 335292,
+      "bytes": 338234,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "72e7279751b24dddfa2603a691c879527a15d90912c6da772a3792611c327b34",
-      "source_blob": "fa1767c06a1d1b1eda18a9ab6b6ff51754e195c8"
+      "sha256": "f54e1be80a22cc4a061bba3b8bef9c9b5b3131ba452bcaccff6e08def8bda19b",
+      "source_blob": "2188441fb74c06d4b35fbfed32dbd11f9795b308"
     },
     {
       "bytes": 9529,
